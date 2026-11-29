@@ -51,7 +51,8 @@
 
   <section>
     <h2>3. Permissions</h2>
-    <p>The app declares <b>no permissions whatsoever</b> — not storage, not camera, not location, and <b>not internet</b>. You can confirm this on the app's Play listing under “App permissions”, or in Android Settings → Apps → Aegis Forensic → Permissions.</p>
+    <p>The app asks for <b>no permissions at all</b> &mdash; no storage, no camera, no location and <b>no internet</b>. Nothing appears under “App permissions” on its Play listing.</p>
+    <p>For completeness: the built manifest contains one entry, <code>com.aegis.forensic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>. The Android support libraries add it automatically so the app can register its own internal broadcast receivers safely. It is private to this app, grants access to nothing on your device, cannot be used by any other app, and Android does not show it to you.</p>
     <p>You choose a picture through Android's own system picker, which hands the app that one image and nothing else. The app never browses your gallery.</p>
   </section>
 
