@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Aegis Forensic</title>
+<meta name="description" content="Privacy policy for the Aegis Forensic Android app. The app has no permissions, no network access and keeps nothing: every image is processed in memory and discarded when you leave.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #0b0f14; --bg2: #16202b; --text: #eef3f8; --muted: #9fb0c0; --accent: #ffb020; --cyan: #38bdf8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--text); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; min-height: 100vh;
+    background: radial-gradient(900px 500px at 80% -10%, rgba(255,176,32,.18), transparent 60%), radial-gradient(700px 500px at 0% 100%, rgba(56,189,248,.16), transparent 60%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 55%, #070a0e); background-attachment: fixed; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 36px 18px 64px; }
+  header { text-align: center; }
+  header img { width: 128px; height: 128px; border-radius: 30px; box-shadow: 0 18px 44px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.12); }
+  h1 { margin: 18px 0 2px; font-size: clamp(28px, 5.5vw, 44px); letter-spacing: .06em; line-height: 1.1; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 14px; letter-spacing: .2em; text-transform: uppercase; }
+  .summary { margin: 28px 0 8px; padding: 18px 22px; border-radius: 18px; background: rgba(56,189,248,.10); border: 1px solid rgba(56,189,248,.45); }
+  .summary b { color: var(--cyan); }
+  section { margin-top: 18px; padding: 20px 22px 8px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.10); }
+  h2 { margin: 0 0 8px; font-size: 19px; color: var(--accent); }
+  a { color: var(--cyan); }
+  ul { padding-left: 20px; }
+  code { background: rgba(255,255,255,.08); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="Aegis Forensic icon">
+    <h1>AEGIS <span>FORENSIC</span></h1>
+    <div class="sub">Privacy Policy</div>
+    <p class="sub" style="letter-spacing:.08em;text-transform:none">Effective date: 29 November 2026</p>
+  </header>
+
+  <div class="summary"><b>In short:</b> the app asks for no permissions, has no internet access, and keeps nothing. You pick a picture, it is sharpened in memory on your own phone, and when you leave the screen it is gone. We operate no server and receive nothing from you.</div>
+
+  <section>
+    <h2>1. Who we are</h2>
+    <p>This policy covers the Android app <b>Aegis Forensic</b> (package <code>com.aegis.forensic</code>), published on Google Play by the developer “epicproject” (“we”, “us”).</p>
+  </section>
+
+  <section>
+    <h2>2. What we collect</h2>
+    <p>Nothing at all. There is no account, no sign-in, no analytics, no crash reporting and no advertising. We run no server, so there is nowhere for your data to go and nothing for us to read.</p>
+  </section>
+
+  <section>
+    <h2>3. Permissions</h2>
+    <p>The app declares <b>no permissions whatsoever</b> — not storage, not camera, not location, and <b>not internet</b>. You can confirm this on the app's Play listing under “App permissions”, or in Android Settings → Apps → Aegis Forensic → Permissions.</p>
+    <p>You choose a picture through Android's own system picker, which hands the app that one image and nothing else. The app never browses your gallery.</p>
+  </section>
+
+  <section>
+    <h2>4. What happens to the picture you open</h2>
+    <ul>
+      <li>It is decoded into memory and scaled down so the longest side is 640 pixels.</li>
+      <li>A SHA-256 digest of the original bytes is computed and shown on screen, so you can record which file you worked on.</li>
+      <li>The deconvolution runs entirely on your phone's processor.</li>
+      <li>Nothing is written to storage, and nothing leaves the device. Closing the app discards everything.</li>
+    </ul>
+    <p>Because nothing is saved, the app also cannot recover your work for you later.</p>
+  </section>
+
+  <section>
+    <h2>5. Third parties</h2>
+    <p>The app contains no third-party SDKs for ads, analytics, attribution or social features. Google Play itself may process data when you download or update the app; that is covered by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>6. Children</h2>
+    <p>The app is a technical imaging tool and is not directed at children. It does not knowingly collect information from anyone, including children under 13 — it collects nothing from anyone.</p>
+  </section>
+
+  <section>
+    <h2>7. What the app does not claim</h2>
+    <p>Aegis Forensic sharpens motion-blurred pictures using published, deterministic signal processing. It does not invent detail that the camera never recorded, and a result it produces is not by itself proof of anything. Treat its output as a processing step whose settings you chose, not as an authority.</p>
+  </section>
+
+  <section>
+    <h2>8. Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </section>
+
+  <section>
+    <h2>9. Contact</h2>
+    <p>Questions about this policy? <a href="https://github.com/epicproject/aegis-forensic-privacy/issues">Open an issue on GitHub</a>, or use the developer contact on the app's Google Play page.</p>
+  </section>
+
+  <footer>© 2026 Aegis Forensic · epicproject</footer>
+</div>
+</body>
+</html>
