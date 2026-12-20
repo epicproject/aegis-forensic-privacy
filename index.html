@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – Aegis Forensic</title>
-<meta name="description" content="Privacy policy for the Aegis Forensic Android app. The app has no permissions, no network access and keeps nothing: every image is processed in memory and discarded when you leave.">
+<meta name="description" content="Privacy policy for the Aegis Forensic Android app. The app has no permissions and no network access. Pictures are processed on your own phone and nothing is sent to us.">
 <link rel="icon" href="icon.png">
 <style>
   :root { --bg: #0b0f14; --bg2: #16202b; --text: #eef3f8; --muted: #9fb0c0; --accent: #ffb020; --cyan: #38bdf8; }
@@ -34,10 +34,10 @@
     <img src="icon.png" alt="Aegis Forensic icon">
     <h1>AEGIS <span>FORENSIC</span></h1>
     <div class="sub">Privacy Policy</div>
-    <p class="sub" style="letter-spacing:.08em;text-transform:none">Effective date: 29 November 2026</p>
+    <p class="sub" style="letter-spacing:.08em;text-transform:none">Effective date: 20 December 2026</p>
   </header>
 
-  <div class="summary"><b>In short:</b> the app asks for no permissions, has no internet access, and keeps nothing. You pick a picture, it is sharpened in memory on your own phone, and when you leave the screen it is gone. We operate no server and receive nothing from you.</div>
+  <div class="summary"><b>In short:</b> the app asks for no permissions and has no internet access. Your pictures are processed on your own phone. It keeps a short list of your cases on the phone, and creates result files only when you choose to save or share them. We operate no server and receive nothing from you.</div>
 
   <section>
     <h2>1. Who we are</h2>
@@ -46,7 +46,7 @@
 
   <section>
     <h2>2. What we collect</h2>
-    <p>Nothing at all. There is no account, no sign-in, no analytics, no crash reporting and no advertising. We run no server, so there is nowhere for your data to go and nothing for us to read.</p>
+    <p>We collect nothing. There is no account, no sign-in, no analytics, no crash reporting and no advertising. We run no server, so there is nowhere for your data to go and nothing for us to read.</p>
   </section>
 
   <section>
@@ -59,36 +59,45 @@
   <section>
     <h2>4. What happens to the picture you open</h2>
     <ul>
-      <li>It is decoded into memory and scaled down so the longest side is 640 pixels.</li>
-      <li>A SHA-256 digest of the original bytes is computed and shown on screen, so you can record which file you worked on.</li>
-      <li>The deconvolution runs entirely on your phone's processor.</li>
-      <li>Nothing is written to storage, and nothing leaves the device. Closing the app discards everything.</li>
+      <li>It is decoded into memory on your phone. The preview is at most 1280 pixels on its longest side; the region you box is read from the original at the resolution the engine can handle.</li>
+      <li>A SHA-256 digest of the original file is computed, so you can record which file you worked on.</li>
+      <li>All restoration runs on your phone's processor. Nothing is uploaded.</li>
+      <li>The app does not keep a copy of your original photo and does not change it.</li>
     </ul>
-    <p>Because nothing is saved, the app also cannot recover your work for you later.</p>
   </section>
 
   <section>
-    <h2>5. Third parties</h2>
+    <h2>5. What is stored on your phone</h2>
+    <ul>
+      <li><b>Case list:</b> for each photo you open, the case number, file name, SHA-256 digest, date and time, and the seal ID if you sealed a result. It stays in the app's private storage and is excluded from Android backup.</li>
+      <li><b>Saved results:</b> if you choose “Save”, the restored image, the boxed region, a chain-of-custody file and any reading-aid image are written to the folder you pick.</li>
+      <li><b>Shared results:</b> if you choose “Share”, those files are first placed in the app's temporary cache and then handed to the app you select. That app's own privacy policy applies to them.</li>
+    </ul>
+    <p>To delete the case list and cache, clear the app's storage in Android settings or uninstall the app. Files you saved to your own folder stay until you delete them.</p>
+  </section>
+
+  <section>
+    <h2>6. Third parties</h2>
     <p>The app contains no third-party SDKs for ads, analytics, attribution or social features. Google Play itself may process data when you download or update the app; that is covered by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
   </section>
 
   <section>
-    <h2>6. Children</h2>
+    <h2>7. Children</h2>
     <p>The app is a technical imaging tool and is not directed at children. It does not knowingly collect information from anyone, including children under 13 — it collects nothing from anyone.</p>
   </section>
 
   <section>
-    <h2>7. What the app does not claim</h2>
-    <p>Aegis Forensic sharpens motion-blurred pictures using published, deterministic signal processing. It does not invent detail that the camera never recorded, and a result it produces is not by itself proof of anything. Treat its output as a processing step whose settings you chose, not as an authority.</p>
+    <h2>8. What the app does not claim</h2>
+    <p>Aegis Forensic sharpens motion-blurred and soft-focus pictures using published, deterministic signal processing. It does not invent detail that the camera never recorded, and a result it produces is not by itself proof of anything. Treat its output as a processing step whose settings you chose, not as an authority.</p>
   </section>
 
   <section>
-    <h2>8. Changes to this policy</h2>
+    <h2>9. Changes to this policy</h2>
     <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
   </section>
 
   <section>
-    <h2>9. Contact</h2>
+    <h2>10. Contact</h2>
     <p>Questions about this policy? <a href="https://github.com/epicproject/aegis-forensic-privacy/issues">Open an issue on GitHub</a>, or use the developer contact on the app's Google Play page.</p>
   </section>
 
